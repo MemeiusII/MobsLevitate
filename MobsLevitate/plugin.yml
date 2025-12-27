@@ -1,0 +1,6 @@
+name: MobsLevitate
+main: me.EthanBilbrey.MobsLevitate.Main
+api-version: 1.16
+version: 1.0
+author: Ethan Bilbrey
+description: when a player crouches, nearby mobs levitate
